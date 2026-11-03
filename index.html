@@ -14,7 +14,16 @@
     <meta property="og:url" content="https://kvmmn.github.io/">
     <meta property="og:title" content="Kaveh Momeni | Data Science & AI Project Management">
     <meta property="og:description" content="Turning AI and data work into shipped products. A 2-week Architecture Sprint for one workflow, and hands-on AI workshops for project teams.">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:site_name" content="Kaveh Momeni">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image" content="https://kvmmn.github.io/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kaveh Momeni. Turning AI and data work into shipped products. Architecture Sprint and AI workshops for project teams.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kaveh Momeni | Data Science & AI Project Management">
+    <meta name="twitter:description" content="Turning AI and data work into shipped products. A 2-week Architecture Sprint for one workflow, and hands-on AI workshops for project teams.">
+    <meta name="twitter:image" content="https://kvmmn.github.io/og.png">
 
     <!-- Favicon: White background, black text, thin blue border -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='3' y='3' width='94' height='94' rx='20' fill='%23ffffff' stroke='%2300d4ff' stroke-width='6'/><text x='50%' y='63%' font-family='-apple-system, BlinkMacSystemFont, sans-serif' font-weight='700' font-size='42' fill='%231a1a1a' text-anchor='middle'>KW</text></svg>">
@@ -35,8 +44,10 @@
             "name": "Kaveh Momeni",
             "jobTitle": "Data Science & AI Project Management Consultant",
             "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" },
-            "email": "mailto:kaveh.momeni@gmail.com",
-            "sameAs": ["https://linkedin.com/in/kvmmn", "https://github.com/kvmmn"]
+            "email": "kaveh.momeni@gmail.com",
+            "sameAs": ["https://linkedin.com/in/kvmmn", "https://github.com/kvmmn"],
+            "knowsAbout": ["Applied machine learning", "MLOps", "Natural language processing", "Demand forecasting", "AI project management", "Workflow automation", "AI governance"],
+            "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Project Management Professional (PMP)", "recognizedBy": { "@type": "Organization", "name": "Project Management Institute" } }
         },
         "makesOffer": [
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Architecture Sprint", "description": "Two weeks, one workflow: constraint map, system and governance design, and a build-ready blueprint." } },
@@ -1233,6 +1244,29 @@
             color: var(--text-muted);
         }
 
+        .case-also {
+            grid-column: 3;
+            margin-top: 1.4rem;
+            padding-top: 1.1rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .case-also .label { display: block; margin-bottom: 0.5rem; }
+
+        .case-also ul { list-style: none; }
+
+        .case-also li {
+            display: grid;
+            grid-template-columns: 9.5rem 1fr;
+            gap: 1rem;
+            padding: 0.55rem 0;
+            font-size: 0.88rem;
+            color: var(--text-soft);
+            line-height: 1.55;
+        }
+
+        .case-also li strong { color: var(--text); font-weight: 500; }
+
         .products {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -1641,7 +1675,7 @@
             .faq-grid { grid-template-columns: 1fr; gap: 1.5rem; }
             .case { grid-template-columns: 2.4rem minmax(0, 1fr); }
             .case-body { grid-column: 2; margin-top: 1.6rem; }
-            .case-tech { grid-column: 2; }
+            .case-tech, .case-also { grid-column: 2; }
         }
 
         @media (max-width: 768px) {
@@ -1696,7 +1730,8 @@
             .group-head { flex-direction: column; gap: 0.2rem; }
             .case { grid-template-columns: 1fr; padding: 1.8rem 0; }
             .case-num { padding-top: 0; margin-bottom: 0.5rem; }
-            .case-body, .case-tech { grid-column: 1; }
+            .case-body, .case-tech, .case-also { grid-column: 1; }
+            .case-also li { grid-template-columns: 1fr; gap: 0.1rem; }
             .case-body div { grid-template-columns: 1fr; gap: 0.2rem; }
             .case-metric { font-size: 1.75rem; }
 
@@ -1771,7 +1806,7 @@
                 <a href="#contact" class="btn-primary js-booking"><span class="btn-label-full">Schedule a 25-minute fit call</span><span class="btn-label-short">Schedule a fit call</span><span class="arrow" aria-hidden="true">→</span></a>
                 <a href="#work" class="text-link">See the work</a>
             </div>
-            <p class="trust-line">PMP® · M.Sc. Data Science · Berlin</p>
+            <p class="trust-line">PMP® · M.Sc. Data Science (2027) · Berlin</p>
         </div>
 
         <figure class="panel demo reveal" id="sprintDemo" data-stage="1" aria-labelledby="demoCaption">
@@ -2037,9 +2072,18 @@
                 <dl class="case-body">
                     <div><dt>Problem</dt><dd>Risks were found by manual review, often 10 or more days after the first signal.</dd></div>
                     <div><dt>Built</dt><dd>An NLP and gradient-boosting pipeline that scores risk from unstructured project data and raises explained alerts inside Jira, where the team already works.</dd></div>
-                    <div><dt>Result</dt><dd>Risks flagged in under 24 hours, with <strong>about 80% less manual review</strong>. One of five AI systems I shipped there, alongside finance intake, scheduling, pricing, and procurement.</dd></div>
+                    <div><dt>Result</dt><dd>Risks flagged in under 24 hours, with <strong>about 80% less manual review</strong>. One of five AI systems I shipped there. The other four are listed below.</dd></div>
                 </dl>
                 <p class="case-tech">ParsBERT · XLM-RoBERTa · XGBoost / LightGBM · SHAP · Jira REST and Forge</p>
+                <div class="case-also">
+                    <span class="label label-muted">Same engagement, four more systems</span>
+                    <ul>
+                        <li><strong>Finance intake</strong><span>Receipts, PDFs, text, and voice notes turned into ledger entries, with reporting in Power BI.</span></li>
+                        <li><strong>Scheduling support</strong><span>Retrieval and agent workflows that draft work breakdowns and surface past changes.</span></li>
+                        <li><strong>Pricing</strong><span>Change-impact and price estimates from project and market data, about 15% more accurate.</span></li>
+                        <li><strong>Procurement</strong><span>Vendor scoring and RFQ preparation support for buyers.</span></li>
+                    </ul>
+                </div>
             </li>
             <li class="case reveal">
                 <span class="case-num">02</span>
@@ -2116,6 +2160,11 @@
             <span class="label label-muted">Also</span>
             <ul class="more-list">
                 <li>
+                    <span class="more-name">Factory workflow portal</span>
+                    <span class="more-desc">Mapped a steel-structures factory's workflows and data flows, then built a Python and Streamlit portal over its existing software. Handed over to the owners as a base for a digital twin.</span>
+                    <span class="more-link muted">Client work</span>
+                </li>
+                <li>
                     <span class="more-name">PMO and delivery governance</span>
                     <span class="more-desc">Financial tracking, risk logs, and executive reporting across 60+ engineering projects.</span>
                     <span class="more-link muted">Client work</span>
@@ -2172,6 +2221,7 @@
                     -->
                     <div data-credential="sap" hidden><dt>SAP</dt><dd><strong>SAP Certified Developer and Consultant</strong><span>SAP, issued MONTH YEAR</span></dd></div>
                     <div><dt>Studying</dt><dd><strong>M.Sc. Data Science</strong><span>Arden University Berlin, expected 2027</span></dd></div>
+                    <div><dt>Training</dt><dd><strong>SAP Developer Associate scholarship</strong><span>Startupistan Germany, ABAP, 2026</span></dd></div>
                     <div><dt>Published</dt><dd><strong>Federated vs. centralized LLMs at the edge</strong><span>JDCS 9(1), 2026, second author</span></dd></div>
                     <div><dt>Taught</dt><dd><strong>AI Applications in Project Management</strong><span>30 hours, three rounds</span></dd></div>
                     <div><dt>Languages</dt><dd><strong>English, Persian</strong><span>German in progress</span></dd></div>
